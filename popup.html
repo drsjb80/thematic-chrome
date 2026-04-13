@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thematic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,300;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="header-top">
+        <span class="logo">◈</span>
+        <h1>Thematic</h1>
+      </div>
+    </header>
+
+    <section class="current-section">
+      <div class="section-label">NOW ACTIVE</div>
+      <div id="current-theme" class="current-card">
+        <div class="current-card-inner">
+          <div class="theme-icon-wrap">
+            <img id="current-icon" class="theme-icon" src="" alt="" />
+            <div id="current-icon-placeholder" class="theme-icon-placeholder">◈</div>
+          </div>
+          <div class="current-info">
+            <div id="current-name" class="current-name">Loading…</div>
+            <div id="current-status" class="current-status"></div>
+          </div>
+          <button id="favorite-btn" class="favorite-btn" title="Add to favorites">
+            <span class="star">★</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="favorites-section">
+      <div class="section-label">FAVORITES</div>
+      <div id="favorites-list" class="favorites-list">
+        <div class="empty-state" id="empty-state">
+          <div class="empty-icon">◇</div>
+          <p>No favorites yet.<br>Save your current theme above.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
