@@ -219,7 +219,7 @@ async function renderFavorites() {
     item.innerHTML = `
       <div class="fav-icon-wrap">
         <img class="fav-icon" src="" alt="" />
-        <div class="fav-icon-placeholder">◈</div>
+        <div class="fav-icon-placeholder"></div>
       </div>
       <div class="fav-info">
         <div class="fav-name">${escapeHtml(fav.name)}</div>

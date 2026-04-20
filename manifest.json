@@ -4,7 +4,7 @@
   "short_name": "Thematic",
   "version": "1.0.0",
   "description": "Save and manage your favorite Chrome themes. Star your current theme, then apply or revisit favorites anytime from the toolbar.",
-  "permissions": ["storage", "management", "tabs"],
+  "permissions": ["storage", "management"],
   "action": {
     "default_popup": "popup.html",
     "default_title": "Theme Favorites"

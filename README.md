@@ -2,6 +2,8 @@
 
 Save and manage your favorite Chrome themes from a handy toolbar popup.
 
+[https://chromewebstore.google.com/detail/thematic/fnplmaliioehdjobgiljdkpbeadeihma](https://chromewebstore.google.com/detail/thematic/fnplmaliioehdjobgiljdkpbeadeihma)
+
 ## Features
 
 - **See your active theme** at a glance in the popup
@@ -36,7 +38,6 @@ Save and manage your favorite Chrome themes from a handy toolbar popup.
 |---|---|
 | `management` | Read installed extensions/themes and enable them |
 | `storage` | Save your favorites list (synced across devices) |
-| `tabs` | Open the Chrome Web Store in a new tab |
 
 ## Notes
 

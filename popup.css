@@ -1,16 +1,14 @@
 :root {
-  --bg: #0e0e10;
-  --surface: #18181c;
-  --surface-2: #222228;
-  --border: #2e2e38;
-  --accent: #c8a96e;
-  --accent-dim: rgba(200, 169, 110, 0.15);
-  --accent-glow: rgba(200, 169, 110, 0.08);
-  --text: #e8e8ec;
-  --text-dim: #888898;
-  --text-muted: #4a4a58;
-  --danger: #e05c5c;
-  --success: #5ccea8;
+  --bg: white;
+  --surface: whitesmoke;
+  --surface-2: gainsboro;
+  --border: silver;
+  --accent: goldenrod;
+  --text: black;
+  --text-dim: darkslategray;
+  --text-muted: gray;
+  --danger: crimson;
+  --success: forestgreen;
   --radius: 10px;
   --radius-sm: 6px;
 }
@@ -55,12 +53,6 @@ header {
   font-size: 20px;
   color: var(--accent);
   line-height: 1;
-  animation: pulse 3s ease-in-out infinite;
-}
-
-@keyframes pulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.5; }
 }
 
 h1 {
@@ -86,17 +78,6 @@ h1 {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
-  position: relative;
-  transition: border-color 0.2s;
-}
-
-.current-card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--accent), transparent);
-  opacity: 0.5;
 }
 
 .current-card-inner {
@@ -166,60 +147,46 @@ h1 {
 /* FAVORITE BUTTON */
 .favorite-btn {
   flex-shrink: 0;
-  width: 34px;
-  height: 34px;
+  width: 40px;
+  height: 40px;
   border-radius: var(--radius-sm);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   background: var(--surface-2);
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
   transition: all 0.2s;
-  position: relative;
-  overflow: hidden;
 }
 
 .favorite-btn:hover {
   border-color: var(--accent);
-  background: var(--accent-dim);
+  background: rgba(200, 169, 110, 0.2);
 }
 
 .favorite-btn .star {
-  font-size: 16px;
-  color: var(--text-muted);
-  transition: all 0.2s;
+  font-size: 22px;
+  color: var(--text-dim);
   display: block;
   line-height: 1;
 }
 
 .favorite-btn:hover .star {
   color: var(--accent);
-  transform: scale(1.2);
+}
+
+.favorite-btn.is-saved {
+  border-color: var(--accent);
+  background: rgba(200, 169, 110, 0.15);
 }
 
 .favorite-btn.is-saved .star {
   color: var(--accent);
 }
 
-.favorite-btn.is-saved {
-  border-color: var(--accent);
-  background: var(--accent-dim);
-}
-
 .favorite-btn:disabled {
   opacity: 0.3;
   cursor: not-allowed;
-}
-
-.favorite-btn:disabled:hover {
-  border-color: var(--border);
-  background: var(--surface-2);
-}
-
-.favorite-btn:disabled:hover .star {
-  color: var(--text-muted);
-  transform: none;
 }
 
 /* FAVORITES LIST */
@@ -235,9 +202,11 @@ h1 {
 .favorites-list::-webkit-scrollbar {
   width: 3px;
 }
+
 .favorites-list::-webkit-scrollbar-track {
   background: transparent;
 }
+
 .favorites-list::-webkit-scrollbar-thumb {
   background: var(--border);
   border-radius: 2px;
@@ -256,12 +225,6 @@ h1 {
 
 .empty-icon {
   font-size: 24px;
-  animation: float 2.5s ease-in-out infinite;
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-4px); }
 }
 
 .empty-state p {
@@ -280,33 +243,16 @@ h1 {
   gap: 10px;
   padding: 8px 10px;
   transition: all 0.15s;
-  animation: slideIn 0.2s ease;
-  position: relative;
-  overflow: hidden;
-}
-
-@keyframes slideIn {
-  from { opacity: 0; transform: translateY(-6px); }
-  to { opacity: 1; transform: translateY(0); }
 }
 
 .fav-item:hover {
   border-color: var(--accent);
-  background: var(--accent-glow);
+  background: rgba(200, 169, 110, 0.05);
 }
 
 .fav-item.is-active {
   border-color: var(--accent);
-  background: var(--accent-dim);
-}
-
-.fav-item.is-active::before {
-  content: '';
-  position: absolute;
-  left: 0; top: 0; bottom: 0;
-  width: 2px;
-  background: var(--accent);
-  border-radius: 2px 0 0 2px;
+  background: rgba(200, 169, 110, 0.1);
 }
 
 .fav-icon-wrap {
@@ -415,7 +361,7 @@ h1 {
 .fav-action-btn:hover {
   border-color: var(--accent);
   color: var(--accent);
-  background: var(--accent-dim);
+  background: rgba(200, 169, 110, 0.1);
 }
 
 .fav-action-btn.remove:hover {
